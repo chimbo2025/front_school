@@ -21,11 +21,11 @@ import {
 import { schoolConfig } from '../config/schoolConfig';
 import { useApp } from '../context/AppContext';
 
-// Generated image assets
+// Campus image assets
 import heroImage from '../assets/images/hero_students_3d_1791118488375.jpg';
-import innovationLabImg from '../assets/images/campus_innovation_lab_1791118500910.jpg';
-import sportsComplexImg from '../assets/images/campus_sports_complex_1791118513151.jpg';
-import creativeArtsImg from '../assets/images/campus_creative_arts_1791118525047.jpg';
+import spaciousCampusImg from '../assets/images/skuli 4.jpeg';
+import playZoneImg from '../assets/images/skuli3.jpeg';
+import courtyardImg from '../assets/images/skul2.jpeg';
 
 interface LandingPageProps {
   onNavigate: (path: string) => void;
@@ -99,25 +99,38 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate, onOpenFees
 
   const campusFacilities = [
     {
-      id: 'innovation',
-      title: 'INNOVATION LABS',
-      image: innovationLabImg,
-      desc: 'Modern tech suite equipped with high-speed computers, interactive smartboards, and robotics kits for future coders.',
-      features: ['1:1 Student Computer Ratio', 'Coding & STEM Curriculum', 'Fiber Optic Connectivity'],
+      id: 'spacious',
+      title: 'SPACIOUS LEARNING ENVIRONMENT',
+      image: spaciousCampusImg,
+      desc: 'A bright, welcoming campus featuring well-maintained green lawns, neat flower beds with black-and-white curbed borders, and clean paved walkways under a clear blue sky.',
+      features: [
+        'Vibrant, well-ventilated classroom blocks',
+        'Landscaped outdoor gardens and lawns',
+        'Safe, paved walkways between buildings',
+      ],
     },
     {
-      id: 'sports',
-      title: 'SPORTS COMPLEX',
-      image: sportsComplexImg,
-      desc: 'Championship basketball court, artificial turf soccer pitch, and athletics track promoting teamwork and physical health.',
-      features: ['FIBA-Standard Basketball Court', 'Junior Turf Soccer Field', 'Professional Athletics Coach'],
+      id: 'play',
+      title: "CHILDREN'S PLAY & RECREATION ZONE",
+      image: playZoneImg,
+      desc: 'A colorful, engaging outdoor space designed for younger students, featuring a vibrant rainbow-painted fence, shaded play structures, and a decorated wall with animal murals.',
+      features: [
+        'Colorful, child-safe fencing and murals',
+        'Covered outdoor play shelter',
+        'Designated tire play area and open courtyard',
+      ],
     },
     {
-      id: 'arts',
-      title: 'CREATIVE ARTS STUDIO',
-      image: creativeArtsImg,
-      desc: 'A vibrant hub for instrumental music, cultural taarab heritage, oil painting, and performing arts performances.',
-      features: ['Pianos & String Instruments', 'Visual Art Easels & Ceramics', 'Acoustic Soundproofing'],
+      id: 'courtyard',
+      title: 'CENTRAL COURTYARD & GARDENS',
+      image: courtyardImg,
+      desc: 'A beautifully designed central courtyard linking the classroom blocks, featuring geometric garden beds, manicured grass patches, and a large shade tree for a relaxing, green school environment.',
+      features: [
+        'Well-kept geometric garden beds',
+        'Mature shade trees and seating areas',
+        'Accessible walkways and ramps',
+        'Decorative educational wall art',
+      ],
     },
   ];
 
